@@ -1,0 +1,26 @@
+.card {
+text-align: center;
+}
+
+
+.greeting {
+background: $card-bg;
+padding: 20px 30px;
+border-radius: $radius;
+box-shadow: 0 4px 15px rgba(0,0,0,.15);
+max-width: 400px;
+margin: 0 auto;
+
+
+&__title {
+font-size: 28px;
+margin-bottom: 10px;
+color: $text-dark;
+}
+
+
+&__text {
+font-size: 18px;
+color: $text-dark;
+}
+}

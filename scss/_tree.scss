@@ -1,0 +1,40 @@
+.tree {
+position: relative;
+width: 200px;
+margin: 0 auto 30px;
+
+
+&__layer {
+margin: 0 auto;
+width: 0;
+height: 0;
+border-left: 100px solid transparent;
+border-right: 100px solid transparent;
+
+
+&--top {
+border-bottom: 120px solid $tree-green;
+}
+
+
+&--middle {
+margin-top: -40px;
+border-bottom: 140px solid $tree-green;
+}
+
+
+&--bottom {
+margin-top: -40px;
+border-bottom: 160px solid $tree-green;
+}
+}
+
+
+&__trunk {
+width: 40px;
+height: 50px;
+background: $trunk;
+margin: -10px auto 0;
+border-radius: 4px;
+}
+}

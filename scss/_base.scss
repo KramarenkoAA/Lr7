@@ -1,0 +1,16 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body.page {
+min-height: 100vh;
+font-family: Arial, sans-serif;
+background: linear-gradient(to bottom, $bg-top 0%, $bg-top 45%, $bg-bottom 100%);
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}

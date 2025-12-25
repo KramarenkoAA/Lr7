@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.page {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0b1d3a 0%, #0b1d3a 45%, #ffffff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tree {
+  position: relative;
+  width: 200px;
+  margin: 0 auto 30px;
+}
+.tree__layer {
+  margin: 0 auto;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+}
+.tree__layer--top {
+  border-bottom: 120px solid #1f7a3a;
+}
+.tree__layer--middle {
+  margin-top: -40px;
+  border-bottom: 140px solid #1f7a3a;
+}
+.tree__layer--bottom {
+  margin-top: -40px;
+  border-bottom: 160px solid #1f7a3a;
+}
+.tree__trunk {
+  width: 40px;
+  height: 50px;
+  background: #7b4a12;
+  margin: -10px auto 0;
+  border-radius: 4px;
+}
+
+.card {
+  text-align: center;
+}
+
+.greeting {
+  background: #ffffff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  margin: 0 auto;
+}
+.greeting__title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #222;
+}
+.greeting__text {
+  font-size: 18px;
+  color: #222;
+}
+
+.snow::before,
+.snow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(white 2px, transparent 3px), radial-gradient(white 1.5px, transparent 3px);
+  background-size: 50px 50px, 80px 80px;
+  animation: snow 15s linear infinite;
+  opacity: 0.6;
+}
+
+.snow::after {
+  animation-duration: 25s;
+  opacity: 0.4;
+}
+
+@keyframes snow {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 0 100vh, 0 100vh;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

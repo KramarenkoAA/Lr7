@@ -1,0 +1,24 @@
+.snow::before,
+.snow::after {
+content: "";
+position: absolute;
+inset: 0;
+background-image:
+radial-gradient(white 2px, transparent 3px),
+radial-gradient(white 1.5px, transparent 3px);
+background-size: 50px 50px, 80px 80px;
+animation: snow 15s linear infinite;
+opacity: 0.6;
+}
+
+
+.snow::after {
+animation-duration: 25s;
+opacity: 0.4;
+}
+
+
+@keyframes snow {
+from { background-position: 0 0, 0 0; }
+to { background-position: 0 100vh, 0 100vh; }
+}
